@@ -32,15 +32,20 @@ proxies:
   servername: ''
 - name: 🇰🇿 KZ 03 - xiaohe
   type: vmess
-  server: 136.176.125.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: 89.44.193.52
+  port: 443
+  uuid: 34417210-fdd7-4168-f99f-9b68e8874a7d
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 136.176.125.8
+  servername: ''
+  network: ws
+  ws-opts:
+    path: /7788/secret
+    headers:
+      Host: ''
 - name: 🇰🇿 KZ 04 - xiaohe
   type: vmess
   server: 136.176.125.8
@@ -51,7 +56,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 136.176.125.8
+  servername: xmfhlpy.com
 - name: 🇰🇿 KZ 05 - xiaohe
   type: ss
   server: 136.176.125.9
@@ -59,17 +64,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇰🇿 KZ 06 - xiaohe
-  type: vmess
-  server: 136.176.125.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -80,7 +74,6 @@ proxy-groups:
   - 🇰🇿 KZ 03 - xiaohe
   - 🇰🇿 KZ 04 - xiaohe
   - 🇰🇿 KZ 05 - xiaohe
-  - 🇰🇿 KZ 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -91,6 +84,5 @@ proxy-groups:
   - 🇰🇿 KZ 03 - xiaohe
   - 🇰🇿 KZ 04 - xiaohe
   - 🇰🇿 KZ 05 - xiaohe
-  - 🇰🇿 KZ 06 - xiaohe
 rules:
 - MATCH,PROXIES
