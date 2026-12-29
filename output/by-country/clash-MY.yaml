@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇲🇾 MY 01 - xiaohe
   type: vmess
-  server: 151.244.14.17
+  server: 151.244.14.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -17,7 +17,7 @@ proxies:
   servername: ''
 - name: 🇲🇾 MY 02 - xiaohe
   type: vmess
-  server: 151.244.14.17
+  server: 152.233.3.33
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -35,7 +35,7 @@ proxies:
   udp: true
 - name: 🇲🇾 MY 04 - xiaohe
   type: vmess
-  server: 151.244.14.8
+  server: 151.244.14.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -53,7 +53,7 @@ proxies:
   udp: true
 - name: 🇲🇾 MY 06 - xiaohe
   type: vmess
-  server: 152.233.3.33
+  server: 151.244.14.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -63,6 +63,31 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇲🇾 MY 07 - xiaohe
+  type: vless
+  server: 172.64.145.202
+  port: 2083
+  uuid: d342d11e-d424-4583-b36e-524ab1f0afa4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: newwk1.f1w.de5.net
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: newwk1.f1w.de5.net
+- name: 🇲🇾 MY 08 - xiaohe
+  type: vmess
+  server: 152.233.3.33
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇲🇾 MY 09 - xiaohe
   type: vmess
   server: 151.244.14.8
   port: 1270
@@ -85,6 +110,8 @@ proxy-groups:
   - 🇲🇾 MY 05 - xiaohe
   - 🇲🇾 MY 06 - xiaohe
   - 🇲🇾 MY 07 - xiaohe
+  - 🇲🇾 MY 08 - xiaohe
+  - 🇲🇾 MY 09 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -97,5 +124,7 @@ proxy-groups:
   - 🇲🇾 MY 05 - xiaohe
   - 🇲🇾 MY 06 - xiaohe
   - 🇲🇾 MY 07 - xiaohe
+  - 🇲🇾 MY 08 - xiaohe
+  - 🇲🇾 MY 09 - xiaohe
 rules:
 - MATCH,PROXIES
