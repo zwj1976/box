@@ -21,7 +21,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: 158.173.197.6
 - name: 🇪🇪 EE 03 - xiaohe
   type: vmess
   server: 158.173.197.8
