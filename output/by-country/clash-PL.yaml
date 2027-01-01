@@ -13,8 +13,8 @@ proxies:
   udp: true
 - name: 🇵🇱 PL 02 - xiaohe
   type: vmess
-  server: 178.95.224.6
-  port: 11371
+  server: 84.20.4.84
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -35,7 +35,7 @@ proxies:
   servername: None
 - name: 🇵🇱 PL 04 - xiaohe
   type: vmess
-  server: 178.95.224.15
+  server: 178.95.224.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -43,7 +43,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇵🇱 PL 05 - xiaohe
   type: ss
   server: 178.95.224.9
@@ -62,7 +62,18 @@ proxies:
   reality-opts:
     public-key: N4reaIrvthnhHKlvFBOOzwmGl9nUVG-TKbaINVlKWXc
   servername: 9adc8ft.pl14.hopnode.icu
-  client-fingerprint: firefox
+  client-fingerprint: chrome
+- name: 🇵🇱 PL 07 - xiaohe
+  type: vmess
+  server: 178.95.224.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -74,6 +85,7 @@ proxy-groups:
   - 🇵🇱 PL 04 - xiaohe
   - 🇵🇱 PL 05 - xiaohe
   - 🇵🇱 PL 06 - xiaohe
+  - 🇵🇱 PL 07 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -85,5 +97,6 @@ proxy-groups:
   - 🇵🇱 PL 04 - xiaohe
   - 🇵🇱 PL 05 - xiaohe
   - 🇵🇱 PL 06 - xiaohe
+  - 🇵🇱 PL 07 - xiaohe
 rules:
 - MATCH,PROXIES
